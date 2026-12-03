@@ -85,7 +85,9 @@ function render(){
     <div class="face back">${item.hint}</div>
   </div>
   <div class="dropzone" role="button" aria-label="مكان وضع الكلمة">اسحبي الكلمة إلى هنا</div>`;
-  card.querySelector('.front').addEventListener('click',()=>card.classList.toggle('flipped'));
+  card.querySelector('.card-inner').addEventListener('click',()=>{
+  card.classList.toggle('flipped');
+});
   const zone=card.querySelector('.dropzone');
   zone.addEventListener('pointerup',()=>{});
   zone.addEventListener('dragover',e=>{e.preventDefault();zone.classList.add('over')});
