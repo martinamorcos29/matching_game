@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ظرة عامة عن شخصية ايليا</title>
+<title>نظرة عامة عن شخصية ايليا</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
 :root{--ink:#26334a;--gold:#e7ad45;--cream:#fffaf0;--green:#4b946b;--red:#d96b6b}
@@ -46,7 +46,7 @@ h2{font-size:19px;margin:20px 0 13px;color:#765124}
 <body>
 <main>
 <header>
-  <h1>ظرة عامة عن شخصية ايليا</h1>
+  <h1>نظرة عامة عن شخصية ايليا</h1>
   <p class="subtitle">يلا نعرف اكتر عن كل صورة ونوصلها بالصفة اللى تناسبها من حياةايليا النبى!</p>
 </header>
 <div class="instructions">💡 يا ترى ايه حكاية كل صورة من دول؟؟.</div>
@@ -130,7 +130,7 @@ function check(item,word,zone){
   zone.animate([{transform:'translateX(0)'},{transform:'translateX(-5px)'},{transform:'translateX(5px)'},{transform:'translateX(0)'}],{duration:220});
  }
 }
-function update(){document.getElementById('bar').style.width=(solved.size/items.length*100)+'%';document.getElementById('status').textContent=`تم حل ${arabicNum(solved.size)} من ${arabicNum(items.length)}`;}
+function update(){document.getElementById('bar').style.width=(solved.size/items.length*100)+'%';document.getElementById('status').textContent=`صفة ${arabicNum(solved.size)} من ${arabicNum(items.length)}`;}
 document.getElementById('restart').addEventListener('click',()=>{document.getElementById('win').style.display='none';render()});
 render();
 </script>
