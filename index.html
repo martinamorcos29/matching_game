@@ -80,11 +80,11 @@ function render(){
   card.innerHTML=`<div class="card-inner">
     <div class="face front">
       <div class="picture"><span class="emoji">${item.emoji}</span><img src="${item.image}" alt="" style="display:none" onload="this.style.display='block';this.previousElementSibling.style.display='none'" onerror="this.style.display='none'"></div>
-      <div class="card-label">اضغطي لاكتشاف المساعدة</div>
+      <div class="card-label">القصة ورا الصورة؟</div>
     </div>
     <div class="face back">${item.hint}</div>
   </div>
-  <div class="dropzone" role="button" aria-label="مكان وضع الكلمة">اسحبي الكلمة إلى هنا</div>`;
+  <div class="dropzone" role="button" aria-label="مكان وضع الكلمة">الصفة المناسبة للصورة</div>`;
   card.querySelector('.card-inner').addEventListener('click',()=>{
   card.classList.toggle('flipped');
 });
@@ -123,10 +123,10 @@ function check(item,word,zone){
  if(word.dataset.id===item.id){
   solved.add(item.id);word.classList.add('used');zone.classList.add('correct');zone.textContent='✓ '+item.word;
   document.querySelector(`.card[data-id="${item.id}"]`).classList.remove('flipped');
-  status.textContent='أحسنتِ! إجابة صحيحة 🌟';update();
+  status.textContent='✅ 🌟';update();
   if(solved.size===items.length)document.getElementById('win').style.display='block';
  }else{
-  status.textContent='حاولي مرة تانية، إنتِ تقدري! 💛';
+  status.textContent='حاولي مرة تانية! ';
   zone.animate([{transform:'translateX(0)'},{transform:'translateX(-5px)'},{transform:'translateX(5px)'},{transform:'translateX(0)'}],{duration:220});
  }
 }
