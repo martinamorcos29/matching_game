@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>رحلة مع إيليا النبي</title>
+<title>ظرة عامة عن شخصية ايليا</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
 :root{--ink:#26334a;--gold:#e7ad45;--cream:#fffaf0;--green:#4b946b;--red:#d96b6b}
@@ -46,26 +46,26 @@ h2{font-size:19px;margin:20px 0 13px;color:#765124}
 <body>
 <main>
 <header>
-  <h1>رحلة مع إيليا النبي</h1>
-  <p class="subtitle">اكتشفي المساعدة، وبعدها وصّلي كل صورة بالكلمة المناسبة!</p>
+  <h1>ظرة عامة عن شخصية ايليا</h1>
+  <p class="subtitle">يلا نعرف اكتر عن كل صورة ونوصلها بالصفة اللى تناسبها من حياةايليا النبى!</p>
 </header>
-<div class="instructions">💡 اضغطي على أي صورة لتظهري المساعدة الموجودة على ظهرها، ثم اسحبي الكلمة الصحيحة إلى المكان أسفل الصورة.</div>
-<h2>أولًا: الصور</h2>
+<div class="instructions">💡 يا ترى ايه حكاية كل صورة من دول؟؟.</div>
+<h2> الصور</h2>
 <section class="cards" id="cards"></section>
-<h2>ثانيًا: الكلمات — اسحبي كل كلمة إلى الصورة المناسبة</h2>
+<h2>صفات ايليا النبى</h2>
 <section class="words" id="words"></section>
 <div class="progress"><span id="bar"></span></div>
-<div class="status" id="status">تم حل ٠ من ٥</div>
-<div class="win" id="win">🎉 برافو! وصلتي كل الصور بالكلمات الصحيحة! أحسنتِ يا بطلة! 🌟</div>
+<div class="status" id="status">صفة ٠ من ٥</div>
+<div class="win" id="win">🎉 كدة اتعرفنا على صفات ايليا النبى .. يلا نفكر نستفاد ايه منهم! 🌟</div>
 <button class="restart" id="restart">إعادة اللعب</button>
 </main>
 <script>
 const items = [
- {id:'rain', word:'غيرة', emoji:'🌧️', image:'images/ghira.jpg', hint:'إيليا أحب ربنا ولم يقبل أن يبتعد الشعب عنه ويعبد البعل. وقف مع الحق ودعا الشعب أن يعرف أن الرب هو الله.'},
- {id:'widow', word:'خدمة', emoji:'🫓', image:'images/khedma.jpg', hint:'إيليا خدم الأرملة وابنها، وربنا اهتم بهما وبارك الدقيق والزيت، وأقام ابنها من الموت.'},
- {id:'naboth', word:'شجاعة', emoji:'🛡️', image:'images/shagaa.jpg', hint:'إيليا لم يخف من الملك أخاب، بل واجهه وقال له الحق ورفض الظلم الذي حدث لنابوت.'},
- {id:'desert', word:'قوة', emoji:'🌿', image:'images/quwa.jpg', hint:'عندما خاف إيليا وتعب وشعر أنه وحده، ربنا اهتم به وأرسل له ملاكًا ليطعمه ويقوّيه ويشجعه.'},
- {id:'heaven', word:'صعود', emoji:'🔥', image:'images/sood.jpg', hint:'في نهاية حياة إيليا، أخذه الله إلى السماء في مركبة نارية.'}
+ {id:'rain', word:'غيرة', emoji:'🌧️', image:'images/ghira.jpg', hint:'الناس بعدت عن ربنا وعبدت أوثان، فإيليا صلى بحرارة إن المطر يقف عشان الناس ترجع لربنا.'},
+ {id:'widow', word:'خدمة', emoji:'🫓', image:'images/khedma.jpg', hint:'إيليا ساعد أرملة فقيرة في وقت الجفاف والدقيق والزيت مخلصوش، وكمان صلى لربنا فابنها قام من الموت.'},
+ {id:'naboth', word:'شجاعة', emoji:'🛡️', image:'images/shagaa.jpg', hint:'الملك أخاب وإيزابل ظلموا نابوت وخدوا أرضه بالغصب، وإيليا ماخافش وواجههم بكلام الحق.'},
+ {id:'desert', word:'قوة', emoji:'🌿', image:'images/quwa.jpg', hint:'إيليا تعب وحس إنه لوحده وخايف، فربنا بعت له ملاك يسنده ويقويه ويشجعه.'},
+ {id:'heaven', word:'صعود', emoji:'🔥', image:'images/sood.jpg', hint:'في نهاية حياة إيليا، ربنا أخد إيليا للسما في مركبة نارية؛ مكافأة ليه على غيرة الحق وتمسكه بربنا طول حياته.'}
 ];
 const cards = document.getElementById('cards');
 const words = document.getElementById('words');
